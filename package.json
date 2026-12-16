@@ -1,0 +1,27 @@
+{
+  "name": "agentic-qa-framework",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test --project=api",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/valen49/agentic-qa-framework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/valen49/agentic-qa-framework/issues"
+  },
+  "homepage": "https://github.com/valen49/agentic-qa-framework#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^24.19.5",
+    "typescript": "^7.0.2"
+  }
+}
